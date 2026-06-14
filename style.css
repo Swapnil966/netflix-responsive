@@ -143,7 +143,7 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   display: flex;
-  gap: 5px;  
+  gap: 5px;
 }
 
 .input-email {
@@ -158,7 +158,7 @@ body {
   font-weight: bold;
 }
 
- .input-email::placeholder {
+.input-email::placeholder {
   color: rgb(180, 180, 180);
 }
 
@@ -179,4 +179,53 @@ body {
 
 .arrow {
   padding-top: 4px;
+}
+
+.container {
+  color: white;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding-left: 150px;
+}
+
+.sub-heading {
+  font-size: 20px;
+}
+
+.left {
+  width: 50%;
+}
+
+.right {
+  width: 50%;
+}
+
+.media {
+  height: 280px;
+  width: 280px;
+}
+
+.tv-image {
+  position: absolute;
+  height: 330px;
+  width: 450px;
+  padding-top: 2px;
+}
+
+.video {
+  position: absolute;
+  height: 290px;
+  width: 340px;
+  margin-left: 55px;
+  margin-top: 8px;
+}
+
+section {
+  border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+}
+
+.section-two {
+  height: 350px;
+  border-bottom: 9px solid rgba(46, 44, 44, 0.368);
 }
