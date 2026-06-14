@@ -1,0 +1,182 @@
+body {
+  background-color: black;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  margin: 0;
+}
+
+.netflix-background-image {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.netflix-bg {
+  width: 100%;
+  height: 100vh;
+  transform: scale(1.4);
+}
+
+.tint {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0, 0, 0, 0.2) 0%,
+      rgba(0, 0, 0, 0.55) 100%
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.8) 0%,
+      rgba(0, 0, 0, 0.45) 25%,
+      rgba(0, 0, 0, 0.45) 75%,
+      rgba(0, 0, 0, 0.85) 100%
+    );
+}
+
+.navbar {
+  position: absolute;
+  top: 8px;
+  left: 150px;
+  display: flex;
+  justify-content: space-between;
+  width: 1200px;
+  height: 80px;
+  align-items: center;
+}
+
+.netflix-logo {
+  width: 150px;
+  height: 100px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.language {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-size: 16px;
+  padding: 10px;
+  width: 127px;
+  height: 32px;
+  border: 1px solid rgba(176, 175, 175, 0.521);
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0);
+  color: white;
+}
+
+.icon-language {
+  width: 17px;
+  height: 17px;
+}
+
+.dropdown-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.sign-in {
+  width: 76px;
+  height: 31px;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  border: none;
+}
+
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+.heading {
+  font-size: 55px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.paragraph {
+  margin-top: 9px;
+  font-size: 22px;
+}
+
+.paragraph-two {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.paragraph-text {
+  color: white;
+  font-size: 19px;
+}
+
+.input {
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 5px;  
+}
+
+.input-email {
+  width: 380px;
+  height: 45px;
+  border: 1px solid rgba(242, 238, 238, 0.395);
+  background-color: rgba(0, 0, 0, 0.196);
+  border-radius: 4px;
+  padding-top: 3px;
+  padding-left: 20px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+ .input-email::placeholder {
+  color: rgb(180, 180, 180);
+}
+
+.get-started {
+  width: 190px;
+  height: 51px;
+  background-color: red;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 23px;
+  font-weight: bold;
+  padding-left: 22px;
+  border-radius: 5px;
+  border: none;
+}
+
+.arrow {
+  padding-top: 4px;
+}
