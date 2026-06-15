@@ -229,3 +229,36 @@ section {
   height: 350px;
   border-bottom: 9px solid rgba(46, 44, 44, 0.368);
 }
+
+.section-3-heading {
+  color: white;
+  margin-left: 200px;
+  font-size: 27px;
+  font-weight: bold;
+  margin-bottom: 0px;
+}
+
+.faq-div {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: 200px;
+  margin-top: 15px;
+}
+
+.question-div {
+  background-color: rgb(45, 45, 45);
+  width: 1000px;
+  height: 80px;
+  font-size: 25px; 
+  padding-left: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expand-icon {
+  padding-right: 20px;
+}
+
