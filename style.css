@@ -295,4 +295,35 @@ section {
   color: rgb(180, 180, 180);
 }
 
+.section-4 {
+  border: none;
+}
+
+.section-5 {
+  margin-top: 90px;
+}
+
+.section-5-para {
+  color: rgb(173, 177, 183);
+  margin-left: 200px;
+  font-size: 17px;
+}
+
+.bottom-container {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 50px;
+}
+
+.individual-container{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+
+a {
+  color: rgb(173, 177, 183);
+}
+
 
