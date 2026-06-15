@@ -262,3 +262,37 @@ section {
   padding-right: 20px;
 }
 
+.section-3 {
+  border: none;
+}
+
+.section-4-para {
+  color: white;
+  margin-left: 450px;
+  margin-top: 55px;
+  font-size: 18px;
+}
+
+.enter-email {
+  display: flex;
+  margin-left: 350px;
+  gap: 10px;
+}
+
+.input-email-2 {
+  width: 600px;
+  height: 45px;
+  border: 1px solid rgba(242, 238, 238, 0.395);
+  background-color: rgba(0, 0, 0, 0.196);
+  border-radius: 4px;
+  padding-top: 3px;
+  padding-left: 20px;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.input-email-2::placeholder {
+  color: rgb(180, 180, 180);
+}
+
+
