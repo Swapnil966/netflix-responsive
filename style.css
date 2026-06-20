@@ -15,315 +15,1200 @@ body {
   margin: 0;
 }
 
-.netflix-background-image {
-  position: relative;
-  width: 100%;
-  height: 100vh;
-  overflow: hidden;
+/* for bigger screens */
+
+@media (min-width: 990px) {
+  .netflix-background-image {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .netflix-bg {
+    width: 100%;
+    height: 100vh;
+    transform: scale(1.4);
+  }
+
+  .tint {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background:
+      radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.2) 0%,
+        rgba(0, 0, 0, 0.55) 100%
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.45) 25%,
+        rgba(0, 0, 0, 0.45) 75%,
+        rgba(0, 0, 0, 0.85) 100%
+      );
+  }
+
+  .navbar {
+    position: absolute;
+    top: 8px;
+    left: 150px;
+    display: flex;
+    justify-content: space-between;
+    width: 1200px;
+    height: 80px;
+    align-items: center;
+  }
+
+  .netflix-logo {
+    width: 150px;
+    height: 100px;
+  }
+
+  .nav-buttons {
+    display: flex;
+    gap: 10px;
+  }
+
+  .language {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px;
+    width: 127px;
+    height: 32px;
+    border: 1px solid rgba(176, 175, 175, 0.521);
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+  }
+
+  .icon-language {
+    width: 17px;
+    height: 17px;
+  }
+
+  .dropdown-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sign-in {
+    width: 76px;
+    height: 31px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+  }
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 2px;
+  }
+
+  .paragraph {
+    margin-top: 9px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .paragraph-two {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-bottom: 0px;
+  }
+
+  .paragraph-text {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 0px;
+  }
+
+  .input {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 5px;
+    margin-top: 0px;
+  }
+
+  .input-email {
+    width: 380px;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .get-started {
+    width: 190px;
+    height: 51px;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 23px;
+    font-weight: bold;
+    padding-left: 22px;
+    border-radius: 5px;
+    border: none;
+  }
+
+  .arrow {
+    padding-top: 4px;
+  }
+
+  /* first video and heading */
+
+  .container {
+    color: white;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-left: 150px;
+    height: 450px;
+  }
+
+  .container-heading {
+    font-size: 50px;
+  }
+
+  .sub-heading {
+    font-size: 20px;
+  }
+
+  .left {
+    width: 50%;
+    padding-bottom: 120px;
+  }
+
+  .right {
+    width: 50%;
+    padding-bottom: 150px;
+  }
+
+  .media {
+    height: 280px;
+    width: 280px;
+  }
+
+  .tv-image {
+    position: absolute;
+    height: 330px;
+    width: 450px;
+    padding-top: 2px;
+  }
+
+  .video {
+    position: absolute;
+    height: 290px;
+    width: 340px;
+    margin-left: 55px;
+    margin-top: 8px;
+  }
+
+  section {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .section-two {
+    height: 390px;
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  /* 3rd container with image */
+
+  .new-container {
+    color: white;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    padding-left: 150px;
+    height: 550px;
+  }
+
+  .mobile-image-div {
+    margin-top: 5px;
+    width: 70%;
+  }
+
+  .mobile-image {
+    width: 100%;
+  }
+
+  /* Kids container */
+
+  .kids-container {
+    display: flex;
+    align-items: center;
+    color: white;
+    margin-top: 20px;
+  }
+
+  .kids-image-div {
+    text-align: center;
+    width: 80%;
+    margin-left: 50px;
+  }
+
+  .kids-image {
+    width: 100%;
+  }
+
+  /* FAQ section */
+
+  .section-3-heading {
+    color: white;
+    margin-left: 200px;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 0px;
+  }
+
+  .faq-div {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 200px;
+    margin-top: 15px;
+  }
+
+  .question-div {
+    background-color: rgb(45, 45, 45);
+    width: 90%;
+    height: 80px;
+    font-size: 25px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .expand-icon {
+    padding-right: 20px;
+  }
+
+  .section-3 {
+    border: none;
+  }
+
+  /* Bottom email */
+
+  .section-4-para {
+    color: white;
+    margin-left: 450px;
+    margin-top: 55px;
+    font-size: 18px;
+  }
+
+  .enter-email {
+    display: flex;
+    margin-left: 350px;
+    gap: 10px;
+    margin-bottom: 70px;
+  }
+
+  .input-email-2 {
+    width: 600px;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email-2::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .section-4 {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+    margin-top: 70px;
+  }
+
+  /* Bottom section */
+
+  .section-5 {
+    margin-top: 50px;
+    border: none;
+  }
+
+  .section-5-para {
+    color: rgb(173, 177, 183);
+    margin-left: 200px;
+    font-size: 17px;
+  }
+
+  .bottom-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+  }
+
+  .individual-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  a {
+    color: rgb(173, 177, 183);
+  }
+
+  /* Final section */
+
+  .final-container {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 14px;
+    margin-left: 200px;
+    margin-top: 60px;
+    height: 230px;
+  }
+
+  .netflix-india {
+    color: rgb(162, 162, 162);
+  }
+
+  .captcha {
+    color: rgb(112, 116, 117);
+    font-size: 13px;
+  }
+
+  .question-div:hover {
+    background-color: rgb(67, 67, 67);
+    cursor: pointer;
+  }
 }
 
-.netflix-bg {
-  width: 100%;
-  height: 100vh;
-  transform: scale(1.4);
+/* for medium screens */
+
+@media (min-width: 586px) and (max-width: 990px) {
+  .netflix-background-image {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .netflix-bg {
+    width: 100%;
+    height: 100vh;
+    transform: scale(1.2);
+  }
+
+  .tint {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background:
+      radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.2) 0%,
+        rgba(0, 0, 0, 0.55) 100%
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.45) 25%,
+        rgba(0, 0, 0, 0.45) 75%,
+        rgba(0, 0, 0, 0.85) 100%
+      );
+  }
+
+  .navbar {
+    position: absolute;
+    top: 8px;
+    left: 3%;
+    display: flex;
+    justify-content: space-between;
+    width: calc(100vw - 40px);
+    height: 80px;
+    align-items: center;
+  }
+
+  .netflix-logo {
+    width: 150px;
+    height: 100px;
+  }
+
+  .nav-buttons {
+    display: flex;
+    gap: 10px;
+  }
+
+  .language {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px;
+    width: 127px;
+    height: 32px;
+    border: 1px solid rgba(176, 175, 175, 0.521);
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+  }
+
+  .icon-language {
+    width: 17px;
+    height: 17px;
+  }
+
+  .dropdown-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sign-in {
+    width: 76px;
+    height: 31px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+  }
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 80vw;
+  }
+
+  .heading {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 2px;
+  }
+
+  .paragraph {
+    margin-top: 9px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .paragraph-two {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-bottom: 0px;
+  }
+
+  .paragraph-text {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 0px;
+  }
+
+  .input {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 5px;
+    margin-top: 0px;
+  }
+
+  .input-email {
+    width: 380px;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .get-started {
+    width: 190px;
+    height: 51px;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 23px;
+    font-weight: bold;
+    padding-left: 22px;
+    border-radius: 5px;
+    border: none;
+  }
+
+  .arrow {
+    padding-top: 4px;
+  }
+
+  .section-one {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  /* first video and heading */
+
+  .container {
+    color: white;
+    width: 95vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 550px;
+  }
+
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+  }
+
+  .container-heading {
+    font-size: 5vmax;
+  }
+
+  .sub-heading {
+    font-size: 2.5vmax;
+    width: 100%;
+  }
+
+  .right {
+    width: 50%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .media {
+    width: 450px;
+    height: 330px;
+    position: relative;
+  }
+
+  .tv-image {
+    position: absolute;
+    height: 330px;
+    width: 450px;
+    top: 0;
+    left: 0;
+    z-index: 2;
+  }
+
+  .video {
+    position: absolute;
+    height: 290px;
+    width: 340px;
+    left: 55px;
+    top: 20px;
+    z-index: 1;
+  }
+
+  .section-two {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .new-container {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 40px;
+    padding-left: 50px;
+    height: 500px;
+    width: 90%;
+    padding-bottom: 40px;
+    margin-top: 60px;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .mobile-image-div {
+    width: 65%;
+    height: 70%;
+  }
+
+  .mobile-image {
+    width: 100%;
+  }
+
+  .new-container-heading {
+    font-size: 5vmin;
+  }
+
+  .new-section-one {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .new-section-two {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  /* Kids container */
+
+  .kids-container {
+    width: 98%;
+    text-align: center;
+    display: flex;
+    flex-direction: column-reverse;
+    color: white;
+    margin-top: 20px;
+  }
+
+  .kids-image-div {
+    text-align: center;
+    width: 80%;
+    margin-left: 50px;
+  }
+
+  .kids-image {
+    width: 100%;
+  }
+
+  .kids-heading {
+    font-size: 5vmax;
+  }
+
+  .new-section-three {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .section-3-heading {
+    color: white;
+    margin-left: 200px;
+    font-size: 3.5vmax;
+    font-weight: bold;
+    margin-bottom: 0px;
+  }
+
+  .faq-div {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 25px;
+    margin-top: 15px;
+  }
+
+  .question-div {
+    background-color: rgb(45, 45, 45);
+    width: 88vw;
+    height: 60px;
+    font-size: 25px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .expand-icon {
+    padding-right: 20px;
+  }
+
+  .section-4-para {
+    color: white;
+    margin-left: 10%;
+    margin-top: 55px;
+    font-size: 18px;
+  }
+
+  .enter-email {
+    display: flex;
+    margin-left: 5%;
+    gap: 10px;
+    margin-bottom: 70px;
+  }
+
+  .input-email-2 {
+    width: 60%;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email-2::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .section-4 {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+    margin-top: 70px;
+  }
+
+  .section-5 {
+    margin-top: 50px;
+    border: none;
+  }
+
+  .section-5-para {
+    color: rgb(173, 177, 183);
+    margin-left: 200px;
+    font-size: 17px;
+  }
+
+  .bottom-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+  }
+
+  .individual-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  a {
+    color: rgb(173, 177, 183);
+  }
+
+  .final-container {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 14px;
+    margin-left: 5%;
+    margin-top: 60px;
+    height: 230px;
+  }
+
+  .netflix-india {
+    color: rgb(162, 162, 162);
+  }
+
+  .captcha {
+    color: rgb(112, 116, 117);
+    font-size: 13px;
+  }
+
+  .question-div:hover {
+    background-color: rgb(67, 67, 67);
+    cursor: pointer;
+  }
 }
 
-.tint {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background:
-    radial-gradient(
-      ellipse at center,
-      rgba(0, 0, 0, 0.2) 0%,
-      rgba(0, 0, 0, 0.55) 100%
-    ),
-    linear-gradient(
-      to bottom,
-      rgba(0, 0, 0, 0.8) 0%,
-      rgba(0, 0, 0, 0.45) 25%,
-      rgba(0, 0, 0, 0.45) 75%,
-      rgba(0, 0, 0, 0.85) 100%
-    );
+/* for smaller screens */
+
+@media (max-width: 586px) {
+  .netflix-background-image {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .netflix-bg {
+    width: 100%;
+    height: 100vh;
+    transform: scale(1.4);
+  }
+
+  .tint {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background:
+      radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0.2) 0%,
+        rgba(0, 0, 0, 0.55) 100%
+      ),
+      linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.45) 25%,
+        rgba(0, 0, 0, 0.45) 75%,
+        rgba(0, 0, 0, 0.85) 100%
+      );
+  }
+
+  .navbar {
+    position: absolute;
+    top: 8px;
+    left: 150px;
+    display: flex;
+    justify-content: space-between;
+    width: 1200px;
+    height: 80px;
+    align-items: center;
+  }
+
+  .netflix-logo {
+    width: 150px;
+    height: 100px;
+  }
+
+  .nav-buttons {
+    display: flex;
+    gap: 10px;
+  }
+
+  .language {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+    padding: 10px;
+    width: 127px;
+    height: 32px;
+    border: 1px solid rgba(176, 175, 175, 0.521);
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0);
+    color: white;
+  }
+
+  .icon-language {
+    width: 17px;
+    height: 17px;
+  }
+
+  .dropdown-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sign-in {
+    width: 76px;
+    height: 31px;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+  }
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+  }
+
+  .heading {
+    font-size: 55px;
+    font-weight: bold;
+    margin-bottom: 2px;
+  }
+
+  .paragraph {
+    margin-top: 9px;
+    font-size: 22px;
+    font-weight: bold;
+  }
+
+  .paragraph-two {
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    margin-bottom: 0px;
+  }
+
+  .paragraph-text {
+    color: white;
+    font-size: 17px;
+    margin-bottom: 0px;
+  }
+
+  .input {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 5px;
+    margin-top: 0px;
+  }
+
+  .input-email {
+    width: 380px;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .get-started {
+    width: 190px;
+    height: 51px;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 23px;
+    font-weight: bold;
+    padding-left: 22px;
+    border-radius: 5px;
+    border: none;
+  }
+
+  .arrow {
+    padding-top: 4px;
+  }
+
+  .container {
+    color: white;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-left: 150px;
+    height: 500px;
+    /* padding-bottom: 40px; */
+  }
+
+  .sub-heading {
+    font-size: 20px;
+  }
+
+  .left {
+    width: 50%;
+    padding-bottom: 120px;
+  }
+
+  .right {
+    width: 50%;
+    padding-bottom: 150px;
+  }
+
+  .media {
+    height: 280px;
+    width: 280px;
+  }
+
+  .tv-image {
+    position: absolute;
+    height: 330px;
+    width: 450px;
+    padding-top: 2px;
+  }
+
+  .video {
+    position: absolute;
+    height: 290px;
+    width: 340px;
+    margin-left: 55px;
+    margin-top: 8px;
+  }
+
+  section {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .section-two {
+    height: 390px;
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+  }
+
+  .section-3-heading {
+    color: white;
+    margin-left: 200px;
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 0px;
+  }
+
+  .faq-div {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 200px;
+    margin-top: 15px;
+  }
+
+  .question-div {
+    background-color: rgb(45, 45, 45);
+    width: 1000px;
+    height: 80px;
+    font-size: 25px;
+    padding-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .expand-icon {
+    padding-right: 20px;
+  }
+
+  .section-3 {
+    border: none;
+  }
+
+  .section-4-para {
+    color: white;
+    margin-left: 450px;
+    margin-top: 55px;
+    font-size: 18px;
+  }
+
+  .enter-email {
+    display: flex;
+    margin-left: 350px;
+    gap: 10px;
+    margin-bottom: 70px;
+  }
+
+  .input-email-2 {
+    width: 600px;
+    height: 45px;
+    border: 1px solid rgba(242, 238, 238, 0.395);
+    background-color: rgba(0, 0, 0, 0.196);
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-left: 20px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  .input-email-2::placeholder {
+    color: rgb(180, 180, 180);
+  }
+
+  .section-4 {
+    border-bottom: 9px solid rgba(46, 44, 44, 0.368);
+    margin-top: 70px;
+  }
+
+  .section-5 {
+    margin-top: 50px;
+    border: none;
+  }
+
+  .section-5-para {
+    color: rgb(173, 177, 183);
+    margin-left: 200px;
+    font-size: 17px;
+  }
+
+  .bottom-container {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+  }
+
+  .individual-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  a {
+    color: rgb(173, 177, 183);
+  }
+
+  .final-container {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 14px;
+    margin-left: 200px;
+    margin-top: 60px;
+    height: 230px;
+  }
+
+  .netflix-india {
+    color: rgb(162, 162, 162);
+  }
+
+  .captcha {
+    color: rgb(112, 116, 117);
+    font-size: 13px;
+  }
+
+  .new-container {
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-left: 150px;
+    height: 500px;
+    padding-bottom: 40px;
+  }
+
+  .new-container-two {
+    color: white;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-left: 150px;
+    height: 430px;
+  }
+
+  .question-div:hover {
+    background-color: rgb(67, 67, 67);
+    cursor: pointer;
+  }
 }
-
-.navbar {
-  position: absolute;
-  top: 8px;
-  left: 150px;
-  display: flex;
-  justify-content: space-between;
-  width: 1200px;
-  height: 80px;
-  align-items: center;
-}
-
-.netflix-logo {
-  width: 150px;
-  height: 100px;
-}
-
-.nav-buttons {
-  display: flex;
-  gap: 10px;
-}
-
-.language {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  font-size: 16px;
-  padding: 10px;
-  width: 127px;
-  height: 32px;
-  border: 1px solid rgba(176, 175, 175, 0.521);
-  border-radius: 4px;
-  background-color: rgba(0, 0, 0, 0);
-  color: white;
-}
-
-.icon-language {
-  width: 17px;
-  height: 17px;
-}
-
-.dropdown-icon {
-  width: 20px;
-  height: 20px;
-}
-
-.sign-in {
-  width: 76px;
-  height: 31px;
-  background-color: red;
-  color: white;
-  border-radius: 5px;
-  font-weight: bold;
-  font-size: 14px;
-  border: none;
-}
-
-.content {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
-  text-align: center;
-}
-
-.heading {
-  font-size: 55px;
-  font-weight: bold;
-  margin-bottom: 2px;
-}
-
-.paragraph {
-  margin-top: 9px;
-  font-size: 22px;
-}
-
-.paragraph-two {
-  position: absolute;
-  top: 70%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-
-.paragraph-text {
-  color: white;
-  font-size: 19px;
-}
-
-.input {
-  position: absolute;
-  top: 80%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  display: flex;
-  gap: 5px;
-}
-
-.input-email {
-  width: 380px;
-  height: 45px;
-  border: 1px solid rgba(242, 238, 238, 0.395);
-  background-color: rgba(0, 0, 0, 0.196);
-  border-radius: 4px;
-  padding-top: 3px;
-  padding-left: 20px;
-  font-size: 17px;
-  font-weight: bold;
-}
-
-.input-email::placeholder {
-  color: rgb(180, 180, 180);
-}
-
-.get-started {
-  width: 190px;
-  height: 51px;
-  background-color: red;
-  color: white;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 23px;
-  font-weight: bold;
-  padding-left: 22px;
-  border-radius: 5px;
-  border: none;
-}
-
-.arrow {
-  padding-top: 4px;
-}
-
-.container {
-  color: white;
-  display: flex;
-  gap: 40px;
-  align-items: center;
-  padding-left: 150px;
-}
-
-.sub-heading {
-  font-size: 20px;
-}
-
-.left {
-  width: 50%;
-}
-
-.right {
-  width: 50%;
-}
-
-.media {
-  height: 280px;
-  width: 280px;
-}
-
-.tv-image {
-  position: absolute;
-  height: 330px;
-  width: 450px;
-  padding-top: 2px;
-}
-
-.video {
-  position: absolute;
-  height: 290px;
-  width: 340px;
-  margin-left: 55px;
-  margin-top: 8px;
-}
-
-section {
-  border-bottom: 9px solid rgba(46, 44, 44, 0.368);
-}
-
-.section-two {
-  height: 350px;
-  border-bottom: 9px solid rgba(46, 44, 44, 0.368);
-}
-
-.section-3-heading {
-  color: white;
-  margin-left: 200px;
-  font-size: 27px;
-  font-weight: bold;
-  margin-bottom: 0px;
-}
-
-.faq-div {
-  color: white;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-left: 200px;
-  margin-top: 15px;
-}
-
-.question-div {
-  background-color: rgb(45, 45, 45);
-  width: 1000px;
-  height: 80px;
-  font-size: 25px; 
-  padding-left: 30px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.expand-icon {
-  padding-right: 20px;
-}
-
-.section-3 {
-  border: none;
-}
-
-.section-4-para {
-  color: white;
-  margin-left: 450px;
-  margin-top: 55px;
-  font-size: 18px;
-}
-
-.enter-email {
-  display: flex;
-  margin-left: 350px;
-  gap: 10px;
-}
-
-.input-email-2 {
-  width: 600px;
-  height: 45px;
-  border: 1px solid rgba(242, 238, 238, 0.395);
-  background-color: rgba(0, 0, 0, 0.196);
-  border-radius: 4px;
-  padding-top: 3px;
-  padding-left: 20px;
-  font-size: 17px;
-  font-weight: bold;
-}
-
-.input-email-2::placeholder {
-  color: rgb(180, 180, 180);
-}
-
-.section-4 {
-  border: none;
-}
-
-.section-5 {
-  margin-top: 90px;
-}
-
-.section-5-para {
-  color: rgb(173, 177, 183);
-  margin-left: 200px;
-  font-size: 17px;
-}
-
-.bottom-container {
-  display: flex;
-  justify-content: space-evenly;
-  margin-top: 50px;
-}
-
-.individual-container{
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-
-}
-
-a {
-  color: rgb(173, 177, 183);
-}
-
-
